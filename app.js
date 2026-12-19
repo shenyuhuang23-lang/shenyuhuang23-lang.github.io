@@ -11,6 +11,7 @@
     tests: ['education','education-tests'], languages: ['education','education-languages'],
     references: ['cv','cv-references'],
     'ipv-research': ['research','ipv-research'], 'copr-research': ['research','copr-research'], 'emotion-research': ['research','emotion-research'], 'emotion-manuscript': ['manuscripts','emotion-manuscript'],
+    'copr-jbr-manuscript': ['manuscripts','copr-jbr-manuscript'], 'talking-manuscript': ['manuscripts','talking-manuscript'], 'responsibility-manuscript': ['manuscripts','responsibility-manuscript'], 'mcm-project': ['projects','mcm-project'],
     'course-projects': ['projects','course-projects'], 'competition-projects': ['projects','competition-projects'], 'workshop-projects': ['projects','workshop-projects'], 'hare-clark-project': ['projects','hare-clark-project'],
   };
   function closeMenu() { nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
@@ -25,7 +26,7 @@
     links.forEach(l=>{if(l.dataset.page===id)l.setAttribute('aria-current','page');else l.removeAttribute('aria-current');});
     document.title=document.getElementById('page-'+id).dataset.title+' | Shenyu Huang';
     closeMenu();
-    if(anchor){if(focus)anchor.focus({preventScroll:true});anchor.scrollIntoView({block:'start',behavior:'instant'});}
+    if(anchor){if(id==='manuscripts'){const abstract=anchor.querySelector('details.paper-abstract');if(abstract)abstract.open=true;}if(focus)anchor.focus({preventScroll:true});anchor.scrollIntoView({block:'start',behavior:'instant'});}
     else if(focus){window.scrollTo({top:0,behavior:'instant'});document.getElementById('content').focus({preventScroll:true});}
   }
   window.addEventListener('hashchange',()=>switchPage(true));
