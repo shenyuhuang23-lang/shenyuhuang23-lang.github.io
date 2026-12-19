@@ -7,4 +7,4 @@ Static website, prepared for GitHub Pages. All files are already built; no depen
 3. On GitHub: Settings → Pages → Build and deployment → Deploy from a branch → main → / (root) → Save.
 4. Open https://shenyuhuang23-lang.github.io/ after the deployment succeeds.
 
-The included documents are public copies. Unpublished manuscript files and confidential mentor comments are not included. Submission identifiers and unnecessary private contact details have been redacted. Keep future sensitive material out of this repository and its commit history.
+The included documents are public copies. Unpublished manuscript files are not included. The GEARS mentor evaluation contains selected original professional feedback and the mentor’s signature in context, with contact information and administrative details omitted. Submission identifiers and unnecessary private contact details have been redacted. Keep future sensitive material out of this repository and its commit history.
